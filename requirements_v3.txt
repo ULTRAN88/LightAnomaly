@@ -1,0 +1,26 @@
+# Core
+torch>=2.1.0
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# Astronomy
+astropy>=5.3.0
+lightkurve>=2.4.0
+
+# API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+pydantic>=2.5.0
+
+# Dimensionality reduction
+umap-learn>=0.5.5
+
+# Interactive viz
+plotly>=5.18.0
+
+# HTTP
+requests>=2.31.0

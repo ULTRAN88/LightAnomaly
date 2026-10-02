@@ -1,0 +1,118 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# IDE / Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Datasets
+# =========================
+data/
+Data/
+dataset/
+Dataset/
+datasets/
+Datasets/
+
+# Raw / processed datasets
+raw_data/
+processed_data/
+processed/
+raw/
+
+# Project-specific dataset folders
+Real_Planets/
+Normal/
+Anomalies/
+Synthetic_Anomalies/
+
+# =========================
+# ML Models / Checkpoints
+# =========================
+Models/
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+
+# =========================
+# Generated results
+# =========================
+results/
+Results/
+outputs/
+Output/
+artifacts/
+
+# CSV files generated during experiments
+*_results.csv
+*_metrics.csv
+anomaly_scores*.csv
+phase_fold_results.csv
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+*.tmp
+*.bak
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Large archives
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.7z
